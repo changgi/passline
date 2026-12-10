@@ -143,9 +143,6 @@
   var TITLE_EN = "Passline — a photograph six months old, a passport six months after issue";
   var META_EN = {"og:locale": "en_US", "og:title": "A photograph six months old, a passport six months after issue", "og:description": "A six-month photograph, the fee annex, validity of 10 or 5 years, three proxy grounds, the six-month pickup window and the 30-day reissue check. A passport register judged by eight signals.", "twitter:title": "Passline — a photograph six months old, a passport six months after issue", "twitter:description": "Photo spec, fee, validity, proxy applications, the refusal check, issue and pickup, loss reissue and return, checked from one passport register.", "og:image:alt": "Passline screen — eight signals on a passport register"};
   var SITE_CSS = "";
-  var TITLE_EN = "Domicile — report within fourteen days, notice within fourteen days of the action";
-  var META_EN = {"og:locale": "en_US", "og:title": "Report within fourteen days, notice within fourteen days of the action", "og:description": "A 14-day report, a 15-day village check, seven days' grace before acting, a 14-day notice and a 30-day objection. A resident register judged by eight signals.", "twitter:title": "Domicile — report within fourteen days, notice within fourteen days of the action", "twitter:description": "Report deadline, village check, urging, ex officio action, notice, objection and retention, checked from one resident register.", "og:image:alt": "Domicile screen — eight signals on a resident registration register"};
-  var SITE_CSS = "";
 
   var KO = /[\uac00-\ud7af]/;
   var KO_G = /[\uac00-\ud7af]/g;

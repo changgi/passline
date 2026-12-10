@@ -1,0 +1,7 @@
+node_modules
+reports/
+snapshots/
+__pycache__/
+_*.py
+_*.mjs
+.probe*.mjs

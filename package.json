@@ -1,0 +1,14 @@
+{
+  "name": "passline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Passline — 여권 발급·재발급·수령 대장의 사진 6개월·수수료 별표·유효기간·대리 세 사유·결격 확인·6개월 미수령·분실 재확인·기존 여권 반납을 여덟 신호로 점검하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "e2e": "python3 scripts/e2e_check.py",
+    "live": "python3 scripts/live_check.py"
+  },
+  "devDependencies": {}
+}
